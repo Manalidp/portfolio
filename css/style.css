@@ -102,3 +102,20 @@ address { font-style: normal; }
 .hero h1 { font-size: 3.4rem; }
 .headline { font-size: 1.4rem; }
 .photo-placeholder { width: 280px; height: 280px; border: 5px solid var(--teal); }
+
+.section > .card + .card { margin-top: 1.25rem; }
+
+.profile-photo {
+    display: block;
+    width: 280px;
+    height: 280px;
+    margin: 0 auto 0.75rem;
+    border-radius: 50%;
+    border: 5px solid var(--teal);
+    object-fit: cover;
+    object-position: center top;
+}
+
+@media (max-width: 700px) {
+    .profile-photo { width: 210px; height: 210px; }
+}

@@ -6,7 +6,17 @@ button.button { font: inherit; cursor: pointer; }
 .sheet table { width: 100%; border-collapse: collapse; }
 .sheet th, .sheet td { border: 1px solid var(--stone); padding: 0.5rem; text-align: left; vertical-align: top; }
 
-@media (max-width: 700px) {
+.biodata h1 { text-align: center; text-transform: uppercase; letter-spacing: 3px; }
+.biodata th { width: 32%; background: var(--stone); }
+
+.pdf-viewer { display: block; width: 100%; height: 90vh; border: 1px solid var(--stone); margin-top: 1rem; }
+
+@media screen and (min-width: 701px) {
+    .resume-html { display: none; }
+}
+
+@media screen and (max-width: 700px) {
+    .pdf-viewer { display: none; }
     .sheet { padding: 1.25rem; }
     .sheet table { font-size: 0.75rem; }
     .sheet address { overflow-wrap: anywhere; }
@@ -14,13 +24,10 @@ button.button { font: inherit; cursor: pointer; }
 
 @media print {
     @page { size: A4; margin: 12mm; }
-    .site-header, .site-footer, .toolbar { display: none; }
+    .site-header, .site-footer, .toolbar, .pdf-viewer { display: none; }
     body { background: #fff; font-size: 10.5pt; line-height: 1.4; }
     .container { width: 100%; }
     .sheet { border: 0; padding: 0; margin: 0; max-width: none; }
     .sheet h2 { margin: 10pt 0 5pt; break-after: avoid; }
     tr, li { break-inside: avoid; }
 }
-
-.biodata h1 { text-align: center; text-transform: uppercase; letter-spacing: 3px; }
-.biodata th { width: 32%; background: var(--stone); }
